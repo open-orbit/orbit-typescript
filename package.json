@@ -1,0 +1,14 @@
+{
+  "name": "@open-orbit/sdk",
+  "version": "0.2.0-draft.1",
+  "description": "Versioned offline ORBIT TypeScript SDK",
+  "license": "Apache-2.0 AND CC-BY-4.0",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "exports": {"types": "./dist/index.d.ts", "import": "./dist/index.js"},
+  "bin": {"orbit-ts": "dist/cli.js"},
+  "files": ["dist", "schemas", "LICENSES", "LICENSE.md", "sdk.json"],
+  "scripts": {"build": "tsc", "test": "npm run build && node --test tests/*.test.mjs", "prepack": "npm run build"},
+  "dependencies": {"ajv": "8.20.0", "ajv-formats": "3.0.1", "jsonc-parser": "3.3.1"},
+  "devDependencies": {"@types/node": "22.15.3", "typescript": "5.9.3"}
+}
